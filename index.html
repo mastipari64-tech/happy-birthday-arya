@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Arya 🎉❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #ffe9f3, #ffd6e8, #ffe9f3);
+        text-align: center;
+        overflow: hidden;
+    }
+
+    h1, h2, p {
+        color: #ff3f80;
+    }
+
+    #messageBox {
+        margin-top: 100px;
+        font-size: 22px;
+        width: 85%;
+        margin-left: auto;
+        margin-right: auto;
+        line-height: 30px;
+        animation: fadeIn 2s;
+    }
+
+    button {
+        font-size: 22px;
+        padding: 12px 28px;
+        margin: 12px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        background: #ff3f80;
+        color: white;
+    }
+
+    .heart {
+        position: fixed;
+        font-size: 25px;
+        animation: float 3s linear;
+    }
+
+    @keyframes float {
+        0% {transform: translateY(0); opacity:1;}
+        100% {transform: translateY(-150px); opacity:0;}
+    }
+
+    @keyframes fadeIn {
+        from {opacity:0; transform:translateY(20px);}
+        to {opacity:1; transform:translateY(0);}
+    }
+</style>
+</head>
+<body>
+
+<!-- Background music (optional) -->
+<audio id="bgMusic" autoplay loop>
+    <source src="https://files.catbox.moe/4ql7ok.mp3" type="audio/mpeg">
+</audio>
+<script>
+document.addEventListener("click", () => {
+    document.getElementById("bgMusic").play();
+});
+</script>
+
+<!-- Floating hearts -->
+<script>
+function createHearts() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.top = "100vh";
+    heart.style.fontSize = (20 + Math.random() * 20) + "px";
+    heart.style.animationDuration = (2 + Math.random() * 2) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 4000);
+}
+setInterval(createHearts, 300);
+</script>
+
+<!-- Main Birthday Message -->
+<div id="messageBox">
+    <h1>Happy Birthday Arya! 🎉❤️</h1>
+    <p>
+        Arya… today is YOUR day, and I just want you to know  
+        how special you are to me. 🥰💖<br><br>
+        Every smile of yours brightens my day,  
+        every laugh feels like music to my heart,  
+        and being with you makes everything perfect. 💗<br><br>
+        On your birthday, I wish you all the love, joy,  
+        and happiness in the world… because YOU deserve it all! 🌸✨
+    </p>
+    <button onclick="showLove()">Open My Surprise 🎁</button>
+</div>
+
+<!-- Surprise Message -->
+<div id="loveBox" style="display:none; margin-top:50px;">
+    <h2>Arya… you are my everything ❤️</h2>
+    <p style="font-size:22px; line-height:30px; width:85%; margin:auto;">
+        I just want to hold your hand,  
+        look into your eyes,  
+        and tell you how much I love you. 💞<br><br>
+        May your birthday be as amazing,  
+        sweet, and unforgettable as YOU are. 🌹💖
+    </p>
+    <div style="margin-top:40px; font-size:50px;">
+        💖💞💖💞💖
+    </div>
+</div>
+
+<script>
+function showLove() {
+    document.getElementById("messageBox").style.display = "none";
+    document.getElementById("loveBox").style.display = "block";
+}
+</script>
+
+</body>
+  </html>
